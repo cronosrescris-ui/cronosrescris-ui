@@ -1,17 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="Cristian Popescu Logos Dual">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="Cristian Popescu Logos Dual - cer negru inelat animat">
 <defs>
 <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#000005"/><stop offset=".55" stop-color="#12002e"/><stop offset="1" stop-color="#2b0500"/></linearGradient>
 <linearGradient id="name" x1="0" x2="1"><stop offset="0" stop-color="#00d5ff"/><stop offset=".35" stop-color="#ffe600"/><stop offset=".65" stop-color="#ff6a00"/><stop offset="1" stop-color="#ff2ea6"/></linearGradient>
-<linearGradient id="gold" x1="0" x2="1"><stop offset="0" stop-color="#fff3a3"/><stop offset=".5" stop-color="#ffb300"/><stop offset="1" stop-color="#ff6f00"/></linearGradient>
-<filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<radialGradient id="planet"><stop offset="0" stop-color="#fff3a3"/><stop offset=".5" stop-color="#ffb300"/><stop offset="1" stop-color="#ff3d00"/></radialGradient>
+<filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
 <rect width="1280" height="360" fill="url(#sky)"/>
-<g fill="#ffffff"><circle cx="60" cy="40" r="2"/><circle cx="150" cy="90" r="1.6"/><circle cx="260" cy="35" r="2.4"/><circle cx="380" cy="70" r="1.5"/><circle cx="520" cy="30" r="2"/><circle cx="660" cy="80" r="1.6"/><circle cx="790" cy="38" r="2.4"/><circle cx="930" cy="72" r="1.5"/><circle cx="1060" cy="34" r="2"/><circle cx="1190" cy="86" r="2.4"/><circle cx="90" cy="300" r="1.8"/><circle cx="1180" cy="310" r="1.8"/><circle cx="470" cy="320" r="1.5"/><circle cx="850" cy="325" r="1.6"/></g>
+<g fill="#ffffff"><circle cx="60" cy="40" r="2"><animate attributeName="opacity" values="1;.2;1" dur="2s" repeatCount="indefinite"/></circle><circle cx="150" cy="90" r="1.6"><animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/></circle><circle cx="260" cy="35" r="2.4"><animate attributeName="opacity" values="1;.3;1" dur="2.4s" repeatCount="indefinite"/></circle><circle cx="380" cy="70" r="1.5"/><circle cx="520" cy="30" r="2"><animate attributeName="opacity" values=".3;1;.3" dur="2.8s" repeatCount="indefinite"/></circle><circle cx="660" cy="80" r="1.8"/><circle cx="800" cy="35" r="2.2"><animate attributeName="opacity" values="1;.2;1" dur="2.2s" repeatCount="indefinite"/></circle><circle cx="960" cy="60" r="1.6"/><circle cx="1100" cy="40" r="2.4"><animate attributeName="opacity" values=".2;1;.2" dur="3.2s" repeatCount="indefinite"/></circle><circle cx="1210" cy="95" r="1.8"/><circle cx="90" cy="300" r="1.7"/><circle cx="430" cy="310" r="2"/><circle cx="900" cy="315" r="1.7"><animate attributeName="opacity" values="1;.3;1" dur="2.6s" repeatCount="indefinite"/></circle><circle cx="1180" cy="290" r="2"/></g>
 <g fill="#ffd54f"><circle cx="210" cy="150" r="2"/><circle cx="730" cy="140" r="2"/><circle cx="1120" cy="170" r="2"/><circle cx="340" cy="300" r="2"/></g>
-<g filter="url(#glow)"><rect x="70" y="105" width="42" height="150" rx="8" fill="#002bff"/><rect x="112" y="105" width="42" height="150" rx="8" fill="#ffe600"/><rect x="154" y="105" width="42" height="150" rx="8" fill="#ff1e1e"/></g>
-<path d="M250 285 C430 190 520 330 700 235 C860 150 950 285 1120 190" fill="none" stroke="url(#gold)" stroke-width="16" stroke-linecap="round" filter="url(#glow)"/>
-<circle cx="1128" cy="186" r="20" fill="url(#gold)" filter="url(#glow)"/><circle cx="1135" cy="180" r="4" fill="#1a0033"/><path d="M1147 190 l34 8 l-32 10" fill="#ff2ea6" filter="url(#glow)"/>
+<g filter="url(#glow)"><rect x="70" y="105" width="42" height="150" rx="8" fill="#002bff"/><rect x="112" y="105" width="42" height="150" rx="8" fill="#ffe600"/><rect x="154" y="105" width="42" height="150" rx="8" fill="#ff1744"/><animate attributeName="opacity" values="1;.75;1" dur="4s" repeatCount="indefinite"/></g>
+<path d="M250 285 C430 190 520 330 700 235 C860 150 950 285 1120 190" fill="none" stroke="#ffb300" stroke-width="5" stroke-linecap="round" opacity=".85"/>
+<g filter="url(#glow)"><circle r="22" fill="url(#planet)"><animateMotion dur="9s" repeatCount="indefinite" path="M250 285 C430 190 520 330 700 235 C860 150 950 285 1120 190"/></circle></g>
+<path d="M1147 250 L1195 160 L1243 250 Z" fill="#ffe600" opacity=".28" filter="url(#glow)"><animate attributeName="opacity" values=".15;.45;.15" dur="3.5s" repeatCount="indefinite"/></path>
+<circle cx="1195" cy="215" r="16" fill="url(#planet)" filter="url(#glow)"/>
 <text x="640" y="128" text-anchor="middle" font-family="Arial, sans-serif" font-size="64" font-weight="900" fill="url(#name)" filter="url(#glow)">CRISTIAN POPESCU</text>
-<text x="640" y="185" text-anchor="middle" font-family="Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="10" fill="#ffffff" filter="url(#glow)">LOGOS DUAL</text>
-<text x="640" y="330" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#ffe9b0">Quantum Physics · Chemistry · Mathematics · Artificial Intelligence · Romania</text>
+<text x="640" y="185" text-anchor="middle" font-family="Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="10" fill="#ffe9b0" filter="url(#glow)">LOGOS DUAL</text>
+<text x="640" y="330" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#ffe9b0">Quantum Physics - Chemistry - Mathematics - Artificial Intelligence - Romania</text>
 </svg>
