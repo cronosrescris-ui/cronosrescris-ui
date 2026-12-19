@@ -1,3 +1,15 @@
+
+
+https://github.com/user-attachments/assets/b225ccde-94bb-4a86-9a5b-d061428d9b93
+
+
+
+https://github.com/user-attachments/assets/8817327d-530e-4d47-8297-426bf10f8c1e
+
+
+
+https://github.com/user-attachments/assets/2ba3ab0a-92d1-4b41-b85e-9e50fd4eeea3
+
 https://github.com/user-attachments/assets/ba8bfccc-dc17-4b7e-a982-6e42e369cc4d
 
 <p align="center"><img src="./1000021330_2_56fu.jpg" alt="Cristian Popescu — Logos Dual, copertă: cer negru înstelat, steag luminos și planetă" width="100%"></p>
