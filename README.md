@@ -1,5 +1,3 @@
-
-
 https://github.com/user-attachments/assets/ba8bfccc-dc17-4b7e-a982-6e42e369cc4d
 
 <p align="center"><img src="./1000021330_2_56fu.jpg" alt="Cristian Popescu — Logos Dual, copertă: cer negru înstelat, steag luminos și planetă" width="100%"></p>
@@ -11,6 +9,28 @@ https://github.com/user-attachments/assets/ba8bfccc-dc17-4b7e-a982-6e42e369cc4d
 🌌 Independent researcher from Romania working at the meeting point of **quantum physics, chemistry, mathematics, artificial intelligence and interactive simulation** — under a black starry sky, in warm vivid light.
 
 **Logos Dual** is the central research programme of this profile. It grew from the early *Cosmic Green* and origin repositories preserved here, and it now connects theory, documents, executable models and games in one open archive.
+
+# 🪐 CELE 15 PROIECTE / TEME LOGOS DUAL — AICI 👇
+
+## 👉 [📂 LOGOS-DUAL-THEMES — depozitul principal cu toate cele 15 teme întregi](https://github.com/cronosrescris-ui/LOGOS-DUAL-THEMES)
+
+**https://github.com/cronosrescris-ui/LOGOS-DUAL-THEMES**
+
+1. [Deterministic Kernel](https://github.com/cronosrescris-ui/LOGOS-DUAL-THEMES/tree/main/themes/logos-dual-deterministic-kernel)
+2. [SDHM & CFA-U2](https://github.com/cronosrescris-ui/LOGOS-DUAL-THEMES/tree/main/themes/sdhm-cfa-u2-integrated-architecture)
+3. [Shadow Core](https://github.com/cronosrescris-ui/LOGOS-DUAL-THEMES/tree/main/themes/shadow-core-specification)
+4. [Logos Shield](https://github.com/cronosrescris-ui/LOGOS-DUAL-THEMES/tree/main/themes/logos-shield-specification)
+5. [Portfolio & B2B Licensing](https://github.com/cronosrescris-ui/LOGOS-DUAL-THEMES/tree/main/themes/logos-dual-portfolio-licensing)
+6. [Executive Summary](https://github.com/cronosrescris-ui/LOGOS-DUAL-THEMES/tree/main/themes/axial-logos-omega-executive-summary)
+7. [CFA Engine](https://github.com/cronosrescris-ui/LOGOS-DUAL-THEMES/tree/main/themes/cfa-logos-dual-engine)
+8. [ENDRO-SCAN](https://github.com/cronosrescris-ui/LOGOS-DUAL-THEMES/tree/main/themes/logos-endro-scan)
+9. [V16-CYBER](https://github.com/cronosrescris-ui/LOGOS-DUAL-THEMES/tree/main/themes/v16-cyber-architecture)
+10. [Macro-Grid](https://github.com/cronosrescris-ui/LOGOS-DUAL-THEMES/tree/main/themes/macro-grid-distributed)
+11. [Sovereign Architecture](https://github.com/cronosrescris-ui/LOGOS-DUAL-THEMES/tree/main/themes/logos-dual-sovereign-architecture)
+12. [Geometric Principle](https://github.com/cronosrescris-ui/LOGOS-DUAL-THEMES/tree/main/themes/geometric-principle-quantum-architecture)
+13. [AERO](https://github.com/cronosrescris-ui/LOGOS-DUAL-THEMES/tree/main/themes/aero-axial-logos-aerospace)
+14. [X12 — Punishment of Forgetting](https://github.com/cronosrescris-ui/LOGOS-DUAL-THEMES/tree/main/themes/punishment-of-forgetting-x-giroscopic)
+15. [Q-Resonance](https://github.com/cronosrescris-ui/LOGOS-DUAL-THEMES/tree/main/themes/q-resonance-logos-dual)
 
 ## 🔗 Legături / Links
 
