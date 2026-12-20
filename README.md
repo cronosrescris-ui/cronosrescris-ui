@@ -18,6 +18,8 @@ https://github.com/user-attachments/assets/ba8bfccc-dc17-4b7e-a982-6e42e369cc4d
 
 # ✨ Cristian Popescu — Logos Dual
 
+> **How to read this work:** The documents are the showcase of the architecture. The technical proof lies in the separate code files, verified by running them — not in copying from the document.
+
 🌌 Independent researcher from Romania working at the meeting point of **quantum physics, chemistry, mathematics, artificial intelligence and interactive simulation** — under a black starry sky, in warm vivid light.
 
 **Logos Dual** is the central research programme of this profile. It grew from the early *Cosmic Green* and origin repositories preserved here, and it now connects theory, documents, executable models and games in one open archive.
